@@ -21,7 +21,7 @@ O formulário não precisa de servidor: ao enviar, ele abre `https://wa.me/55219
 
 ## Fotos locais
 
-As três fotos originais foram baixadas da prévia do projeto e estão em `assets/matheus-capa.webp`, `assets/matheus-treino.webp` e `assets/matheus-perfil.webp`. A página não carrega imagens da Lovable.
+As fotos estão em `assets/matheus-capa.webp`, `assets/matheus-treino.webp` e `assets/matheus-perfil.webp`. A imagem do Sobre é a montagem enviada por Baú em 2026-12-20, exibida inteira na proporção original. A página não carrega imagens da Lovable.
 
 ## Decisões de conteúdo
 
